@@ -126,8 +126,7 @@ C:\Windows\System32\license.rtf
 
 - **版本**：1.0
 - **作者**：0xShe
-- **环境**：Java 8+ | Maven 3.x | Burp 2022.9.5+
-- **主题**：黑底绿字经典黑客风格
+- **环境**：Java 8+ | Burp 2022.9.5+
 
 ---
 
