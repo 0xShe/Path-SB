@@ -5,11 +5,11 @@
 ## 快速开始
 
 ### *******下载和解压密码**********
-```
-访问官网：https://sbbbb.cn 找到0xShe工具 点击进去即可获取解压密码
+##
+##访问官网：https://sbbbb.cn 找到0xShe工具 点击进去即可获取解压密码
 <img width="804" height="419" alt="image" src="https://github.com/user-attachments/assets/6f0db719-3ba7-4269-8d8e-3fcd01007ced" />
 
-```
+---
 <img width="1499" height="929" alt="1" src="https://github.com/user-attachments/assets/cd63e305-9aea-419a-846d-06e71b5df490" />
 
 
